@@ -42,6 +42,9 @@ const songSchema = mongoose.Schema(
       type: String,
       required: true,
     },
+    song_cover_file_id: {
+      type: String,
+    },
 
     uploaded_by: {
       type: mongoose.Schema.Types.ObjectId,
